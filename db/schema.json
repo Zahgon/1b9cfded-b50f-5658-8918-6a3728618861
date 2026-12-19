@@ -1,0 +1,181 @@
+{
+ "test_database.advances": {
+  "documents": 2,
+  "fields": [
+   "_id",
+   "amount",
+   "business_id",
+   "created_at",
+   "created_by",
+   "date",
+   "description",
+   "id",
+   "staff_id",
+   "status"
+  ]
+ },
+ "test_database.staff": {
+  "documents": 3,
+  "fields": [
+   "_id",
+   "business_id",
+   "created_at",
+   "cycle_paused",
+   "cycle_start",
+   "designation",
+   "id",
+   "joining_date",
+   "leaving_date",
+   "monthly_salary",
+   "name",
+   "pay_day",
+   "phone",
+   "photo",
+   "salary_method",
+   "schedule_type",
+   "status",
+   "user_id"
+  ]
+ },
+ "test_database.fines": {
+  "documents": 0,
+  "fields": []
+ },
+ "test_database.businesses": {
+  "documents": 1,
+  "fields": [
+   "_id",
+   "active_staff_count",
+   "created_at",
+   "id",
+   "location",
+   "logo",
+   "name",
+   "onboarded",
+   "owner_user_id",
+   "settings.allow_future_attendance_days",
+   "settings.late_fine_per_hour",
+   "settings.leave_quota_period",
+   "settings.paid_leave_quota",
+   "settings.pay_day",
+   "settings.salary_method",
+   "settings.schedule_type",
+   "status",
+   "type"
+  ]
+ },
+ "test_database.audit_logs": {
+  "documents": 15,
+  "fields": [
+   "_id",
+   "action",
+   "business_id",
+   "created_at",
+   "details.amount",
+   "details.date",
+   "details.from",
+   "details.hours_late",
+   "details.name",
+   "details.reason",
+   "details.staff_id",
+   "details.to",
+   "details.was",
+   "entity",
+   "entity_id",
+   "id",
+   "user_id",
+   "user_name"
+  ]
+ },
+ "test_database.obligations": {
+  "documents": 3,
+  "fields": [
+   "_id",
+   "business_id",
+   "cancelled",
+   "created_at",
+   "due_date",
+   "id",
+   "monthly_salary",
+   "original_due_date",
+   "other_deductions",
+   "period_end",
+   "period_start",
+   "salary_method",
+   "schedule_type",
+   "staff_id",
+   "version"
+  ]
+ },
+ "test_database.transactions": {
+  "documents": 0,
+  "fields": []
+ },
+ "test_database.login_attempts": {
+  "documents": 0,
+  "fields": []
+ },
+ "test_database.advance_recoveries": {
+  "documents": 0,
+  "fields": []
+ },
+ "test_database.users": {
+  "documents": 2,
+  "fields": [
+   "_id",
+   "business_id",
+   "created_at",
+   "email",
+   "id",
+   "name",
+   "password_hash",
+   "phone",
+   "role",
+   "security_answer_hash",
+   "security_question",
+   "staff_id"
+  ]
+ },
+ "test_database.notifications": {
+  "documents": 1,
+  "fields": [
+   "_id",
+   "business_id",
+   "created_at",
+   "id",
+   "key",
+   "kind",
+   "message",
+   "obligation_id",
+   "read"
+  ]
+ },
+ "test_database.memberships": {
+  "documents": 1,
+  "fields": [
+   "_id",
+   "business_id",
+   "created_at",
+   "id",
+   "role",
+   "user_id"
+  ]
+ },
+ "test_database.attendance": {
+  "documents": 1,
+  "fields": [
+   "_id",
+   "business_id",
+   "created_at",
+   "date",
+   "fine_amount",
+   "fine_rate",
+   "hours_late",
+   "id",
+   "note",
+   "staff_id",
+   "status",
+   "updated_at"
+  ]
+ }
+}
